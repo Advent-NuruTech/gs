@@ -4,6 +4,7 @@ import Image from "next/image";
 import ServeImageCarousel from "@/components/serve/ServeImageCarousel";
 import ServeLearningPath from "@/components/serve/ServeLearningPath";
 import ServeInstallButton from "@/components/serve/ServeInstallButton";
+import ServeQuickNavigation from "@/components/serve/ServeQuickNavigation";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -92,12 +93,15 @@ export default function ServeIfSavedPage() {
             </Link>
           </nav>
 
-          <Link
-            href="/serve/register"
-            className="rounded-full bg-[#a5ff00] px-5 py-2.5 text-sm font-bold text-[#06182b] transition hover:scale-[1.02]"
-          >
-            Register
-          </Link>
+          <div className="flex items-center gap-1">
+            <Link
+              href="/serve/register"
+              className="rounded-full bg-[#a5ff00] px-5 py-2.5 text-sm font-bold text-[#06182b] transition hover:scale-[1.02]"
+            >
+              Register
+            </Link>
+            <ServeQuickNavigation />
+          </div>
         </div>
       </header>
 
