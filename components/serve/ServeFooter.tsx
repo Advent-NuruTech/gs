@@ -12,6 +12,7 @@ const usefulLinks = [
   { href: "/serve/baptismal-vows", label: "Baptismal vows" },
   { href: "/serve/fundamental-principles", label: "Fundamental principles" },
   { href: "/serve/library", label: "Learning library" },
+  { href: "/serve/donate", label: "Support SERVE" },
   { href: "/serve/register", label: "Register" },
 ];
 

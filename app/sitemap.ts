@@ -19,6 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       { path: "/terms", priority: 0.3 },
       { path: "/privacy", priority: 0.3 },
       { path: "/cookies", priority: 0.3 },
+      { path: "/donate", priority: 0.5 },
       { path: "/register", priority: 0.7 },
       { path: "/seven-pillars", priority: 0.7 },
       { path: "/timetable", priority: 0.8 },

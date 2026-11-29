@@ -4,6 +4,7 @@ import crypto from "node:crypto";
 import { fulfillByReference } from "@/lib/paystack/fulfill";
 import { fulfillDesignOrder } from "@/lib/designs/fulfill";
 import { fulfillAdventPayInvoice } from "@/lib/advent-pay/invoices";
+import { fulfillServeDonation } from "@/lib/serve/donations";
 
 export const runtime = "nodejs";
 
@@ -40,6 +41,9 @@ export async function POST(request: NextRequest) {
         // its reference update commits. Returning a non-2xx response lets
         // Paystack retry rather than leaving a successful payment pending.
         if (!result.ok && result.status !== "void") throw new Error(result.message ?? "Payment was not settled.");
+      } else if (reference.startsWith("sd_")) {
+        const result = await fulfillServeDonation(reference);
+        if (!result.ok) throw new Error(result.message ?? "SERVE donation was not confirmed.");
       } else if (reference.startsWith("dz_")) {
         await fulfillDesignOrder(reference);
       } else {

@@ -25,6 +25,8 @@ export async function middleware(request: NextRequest) {
       "/about",
       "/baptismal-vows",
       "/cookies",
+      "/donate",
+      "/donate/success",
       "/fundamental-principles",
       "/library",
       "/privacy",

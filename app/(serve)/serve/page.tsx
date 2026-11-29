@@ -91,6 +91,9 @@ export default function ServeIfSavedPage() {
             <Link href="/serve/library" className="hover:text-[#a5ff00]">
               Library
             </Link>
+            <Link href="/serve/donate" className="hover:text-[#a5ff00]">
+              Support SERVE
+            </Link>
           </nav>
 
           <div className="flex items-center gap-1">
@@ -147,6 +150,13 @@ export default function ServeIfSavedPage() {
                 className="rounded-full border border-white/30 px-7 py-4 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]"
               >
                 Explore the studies
+              </Link>
+
+              <Link
+                href="/serve/donate"
+                className="rounded-full border border-[#a5ff00]/60 px-7 py-4 font-bold text-[#a5ff00] hover:bg-[#a5ff00] hover:text-[#06182b]"
+              >
+                Support SERVE
               </Link>
 
               <ServeInstallButton />

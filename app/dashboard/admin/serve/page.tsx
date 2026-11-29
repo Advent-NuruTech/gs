@@ -10,12 +10,13 @@ import RichTextEditor from "@/components/ui/RichTextEditor";
 import StatusCard from "@/components/ui/StatusCard";
 import ServeGalleryManager from "./ServeGalleryManager";
 import ServeLibraryManager from "./ServeLibraryManager";
+import ServeDonationManager from "./ServeDonationManager";
 import ServeTeamManager from "./ServeTeamManager";
 import { useRoleGuard } from "@/hooks/useRoleGuard";
 import type { ServeApplication, ServeApplicationStatus, ServePillarEntry, ServeTimetableEntry } from "@/lib/serve/types";
 
 type ApplicationDraft = Omit<ServeApplication, "created_at" | "updated_at">;
-type AdminTab = "registrations" | "timetable" | "pillars" | "team" | "library" | "gallery";
+type AdminTab = "registrations" | "timetable" | "pillars" | "team" | "library" | "gallery" | "donations";
 
 async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
   const response = await fetch(url, {
@@ -322,6 +323,7 @@ export default function ServeAdminPage() {
     { id: "team", label: "Team" },
     { id: "library", label: "Library" },
     { id: "gallery", label: "Gallery" },
+    { id: "donations", label: "Donations" },
   ];
 
   const handleTabKeyDown = (event: KeyboardEvent<HTMLButtonElement>, currentIndex: number) => {
@@ -569,6 +571,15 @@ export default function ServeAdminPage() {
         hidden={activeTab !== "gallery"}
       >
         <ServeGalleryManager />
+      </section>
+      <section
+        id="serve-tabpanel-donations"
+        role="tabpanel"
+        tabIndex={0}
+        aria-labelledby="serve-tab-donations"
+        hidden={activeTab !== "donations"}
+      >
+        <ServeDonationManager />
       </section>
     </section>
   );
