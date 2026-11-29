@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { createPortal } from "react-dom";
 import { MoreVertical, X } from "lucide-react";
 
 const navigationLinks = [
@@ -14,6 +15,7 @@ const navigationLinks = [
   { href: "/serve/baptismal-vows", label: "Baptismal vows" },
   { href: "/serve/fundamental-principles", label: "Fundamental principles" },
   { href: "/serve/library", label: "Learning library" },
+  { href: "/serve/donate", label: "Support SERVE" },
   { href: "/serve/register", label: "Register" },
 ];
 
@@ -27,6 +29,8 @@ export default function ServeQuickNavigation() {
     if (!isOpen) return;
 
     const trigger = triggerRef.current;
+    const previousBodyOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     closeRef.current?.focus();
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
@@ -58,6 +62,7 @@ export default function ServeQuickNavigation() {
 
     return () => {
       document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = previousBodyOverflow;
       trigger?.focus();
     };
   }, [isOpen]);
@@ -75,7 +80,7 @@ export default function ServeQuickNavigation() {
         <MoreVertical className="h-5 w-5" aria-hidden="true" />
       </button>
 
-      {isOpen ? (
+      {isOpen ? createPortal(
         <div className="fixed inset-0 z-[60]">
           <button
             type="button"
@@ -105,7 +110,7 @@ export default function ServeQuickNavigation() {
                 <X className="h-5 w-5" aria-hidden="true" />
               </button>
             </div>
-            <nav aria-label="SERVE pages" className="overflow-y-auto py-4">
+            <nav aria-label="SERVE pages" className="min-h-0 flex-1 overflow-y-auto overscroll-contain py-4">
               <ul className="space-y-1">
                 {navigationLinks.map(({ href, label }) => (
                   <li key={href}>
@@ -121,7 +126,8 @@ export default function ServeQuickNavigation() {
               </ul>
             </nav>
           </aside>
-        </div>
+        </div>,
+        document.body,
       ) : null}
     </>
   );
