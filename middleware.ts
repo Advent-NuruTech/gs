@@ -21,7 +21,18 @@ export async function middleware(request: NextRequest) {
   const forwardedHost = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? "";
   const hostname = forwardedHost.split(":")[0].toLowerCase().replace(/^www\./, "");
   if (hostname === "serve.adventskool.co.ke") {
-    if (pathname === "/" || ["/register", "/timetable", "/library", "/terms", "/privacy", "/cookies"].includes(pathname)) {
+    if (pathname === "/" || [
+      "/about",
+      "/baptismal-vows",
+      "/cookies",
+      "/fundamental-principles",
+      "/library",
+      "/privacy",
+      "/register",
+      "/seven-pillars",
+      "/terms",
+      "/timetable",
+    ].includes(pathname)) {
       const rewriteUrl = request.nextUrl.clone();
       rewriteUrl.pathname = pathname === "/" ? "/serve" : `/serve${pathname}`;
       const rewrite = NextResponse.rewrite(rewriteUrl);

@@ -1,9 +1,33 @@
 import type { MetadataRoute } from "next";
 
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://adventskool.co.ke").replace(/\/$/, "");
+const serveSiteUrl = "https://serve.adventskool.co.ke";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes = [
+    {
+      url: serveSiteUrl,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
+    ...[
+      { path: "/about", priority: 0.7 },
+      { path: "/baptismal-vows", priority: 0.6 },
+      { path: "/fundamental-principles", priority: 0.6 },
+      { path: "/library", priority: 0.7 },
+      { path: "/terms", priority: 0.3 },
+      { path: "/privacy", priority: 0.3 },
+      { path: "/cookies", priority: 0.3 },
+      { path: "/register", priority: 0.7 },
+      { path: "/seven-pillars", priority: 0.7 },
+      { path: "/timetable", priority: 0.8 },
+    ].map(({ path, priority }) => ({
+      url: `${serveSiteUrl}${path}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority,
+    })),
     {
       url: siteUrl,
       lastModified: new Date(),

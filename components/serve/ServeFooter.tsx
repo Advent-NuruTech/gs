@@ -5,10 +5,18 @@ const SERVE_CONTACT_EMAIL = "ifsavedserve@gmail.com";
 
 const usefulLinks = [
   { href: "/serve", label: "SERVE* If Saved home" },
+  { href: "/serve/about", label: "About SERVE and our team" },
+  { href: "/serve/about#team", label: "Meet the team" },
   { href: "/serve/timetable", label: "Study timetable" },
+  { href: "/serve/seven-pillars", label: "Seven Pillars" },
+  { href: "/serve/baptismal-vows", label: "Baptismal vows" },
+  { href: "/serve/fundamental-principles", label: "Fundamental principles" },
   { href: "/serve/library", label: "Learning library" },
   { href: "/serve/register", label: "Register" },
 ];
+
+const whatsappHref =
+  "https://wa.me/254142225233?text=Hello%20SERVE%20If%20Saved%2C%20I%20found%20you%20from%20your%20website.";
 
 const legalLinks = [
   { href: "/serve/terms", label: "Terms & Conditions" },
@@ -21,16 +29,24 @@ const socialLinks = [
     label: "YouTube",
     icon: Youtube,
     className: "bg-[#ff0000] hover:bg-[#dc0000]",
+    href: "https://youtube.com/@serveifsaved?si=0WpmAvPWUsDNLHIR",
   },
   {
     label: "TikTok",
     icon: Music2,
     className: "bg-[#010101] hover:bg-slate-800",
+    href: "https://www.tiktok.com/@egw.quotes.014222?_r=1&_t=ZS-9Bntj6xiuBk",
   },
   {
     label: "Instagram",
     icon: Instagram,
     className: "bg-gradient-to-br from-violet-600 via-pink-600 to-amber-500 hover:opacity-90",
+  },
+  {
+    label: "WhatsApp",
+    icon: MessageCircle,
+    className: "bg-[#25d366] hover:bg-[#1fb957]",
+    href: whatsappHref,
   },
 ];
 
@@ -110,18 +126,32 @@ export default function ServeFooter() {
           <div>
             <h2 className="text-sm font-bold uppercase tracking-wider text-white">Follow SERVE</h2>
             <div className="mt-4 flex flex-wrap gap-3">
-              {socialLinks.map(({ label, icon: Icon, className }) => (
-                <span
-                  key={label}
-                  title={`${label} profile coming soon`}
-                  aria-label={`${label} profile coming soon`}
-                  className={`inline-flex h-10 w-10 items-center justify-center rounded-full text-white opacity-80 ${className}`}
-                >
-                  <Icon className="h-5 w-5" aria-hidden="true" />
-                </span>
+              {socialLinks.map(({ label, icon: Icon, className, href }) => (
+                href ? (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`Follow SERVE on ${label}`}
+                    aria-label={`Follow SERVE on ${label}`}
+                    className={`inline-flex h-10 w-10 items-center justify-center rounded-full text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a5ff00] ${className}`}
+                  >
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <span
+                    key={label}
+                    title={`${label} profile coming soon`}
+                    aria-label={`${label} profile coming soon`}
+                    className={`inline-flex h-10 w-10 items-center justify-center rounded-full text-white opacity-60 ${className}`}
+                  >
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                )
               ))}
             </div>
-            <p className="mt-3 text-xs text-white/50">Social profiles coming soon</p>
+            <p className="mt-3 text-xs text-white/50">Follow SERVE on YouTube and TikTok, or send us a WhatsApp message.</p>
           </div>
         </div>
 

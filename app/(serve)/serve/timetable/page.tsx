@@ -51,7 +51,7 @@ export default function TimetablePage() {
 
       {/* HERO */}
       <section className="relative isolate overflow-hidden">
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_10%,rgba(6,24,43,.94)_55%,rgba(6,24,43,.65)),url('/images/bible.jpg')] bg-cover bg-center" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_10%,rgba(6,24,43,.94)_55%,rgba(6,24,43,.65)),url('/images/serve/bible.jpg')] bg-cover bg-center" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent to-[#06182b]" />
 
         <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">

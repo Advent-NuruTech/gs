@@ -4,6 +4,21 @@ import Image from "next/image";
 import ServeImageCarousel from "@/components/serve/ServeImageCarousel";
 import ServeLearningPath from "@/components/serve/ServeLearningPath";
 import ServeInstallButton from "@/components/serve/ServeInstallButton";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "SERVE* If Saved — Bible Study Journey",
+  description: "Forty Bible studies over four months: a Scripture-first journey to learn, live, and serve.",
+  alternates: { canonical: "https://serve.adventskool.co.ke/" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    siteName: "SERVE* If Saved",
+    title: "SERVE* If Saved — Bible Study Journey",
+    description: "Forty Bible studies over four months: a Scripture-first journey to learn, live, and serve.",
+    url: "https://serve.adventskool.co.ke/",
+  },
+};
 
 function ServeLogoText({
   size = "normal",
@@ -58,9 +73,9 @@ export default function ServeIfSavedPage() {
           </a>
 
           <nav className="hidden items-center gap-8 text-sm text-white/75 md:flex">
-            <a href="#about" className="hover:text-[#a5ff00]">
+            <Link href="/serve/about" className="hover:text-[#a5ff00]">
               About
-            </a>
+            </Link>
 
             <a href="#journey" className="hover:text-[#a5ff00]">
               40-Day Series
@@ -88,7 +103,7 @@ export default function ServeIfSavedPage() {
 
       {/* HERO */}
       <section className="relative isolate overflow-hidden">
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_12%,rgba(6,24,43,.88)_48%,rgba(6,24,43,.2)),url('/images/bible.jpg')] bg-cover bg-center" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_12%,rgba(6,24,43,.88)_48%,rgba(6,24,43,.2)),url('/images/serve/bible.jpg')] bg-cover bg-center" />
 
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-transparent to-[#06182b]" />
 
@@ -155,125 +170,16 @@ export default function ServeIfSavedPage() {
         </div>
       </section>
 
-      {/* ABOUT */}
-      <section id="about" className="mx-auto max-w-7xl px-5 py-24">
-        <div className="mx-auto max-w-4xl">
-          <p className="mb-3 text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">
-            SERVE IF SAVED
+      <section id="about" className="mx-auto max-w-7xl px-5 py-20">
+        <div className="mx-auto max-w-4xl rounded-3xl border border-white/10 bg-white/[.04] p-7 sm:p-10">
+          <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Our story</p>
+          <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">40 Studies. 4 Months. One Foundation.</h2>
+          <p className="mt-5 max-w-2xl leading-7 text-white/70">
+            Discover the mission behind SERVE* If Saved, meet the team, and learn how this Scripture-first journey prepares people to serve.
           </p>
-
-          <h2 className="text-3xl font-black leading-tight sm:text-5xl">
-            40 Studies. 4 Months. One Foundation.
-          </h2>
-
-          <div className="mt-8 space-y-5 text-lg leading-8 text-white/70">
-            <p className="font-bold text-white">
-              Every Christian is born into the kingdom as a missionary.
-            </p>
-
-            <p>
-              If you have tasted the word of life, you cannot keep it to
-              yourself. You must share it, in every way you can.
-            </p>
-
-            <p>
-              But how can people believe without hearing, and how can they hear
-              without a preacher? Faith comes by hearing, and hearing by the
-              word of God. Before you serve, you must first hear, be convicted
-              by present truth, and be found standing in the kingdom.
-            </p>
-
-            <p className="font-bold text-white">
-              You cannot preach a gospel that has not saved you.
-            </p>
-
-            <p>
-              Someone who wants to rescue a drowning person from a fast current
-              must first stand on firm ground. That is the purpose of this
-              series: <strong className="text-white">to plant your feet.</strong>
-            </p>
-          </div>
-
-          <div className="mt-12 grid gap-10 sm:grid-cols-2">
-            <div>
-              <h3 className="text-2xl font-black text-white">
-                What is Serve If Saved?
-              </h3>
-              <p className="mt-4 leading-7 text-white/70">
-                Serve If Saved is a mission to teach present truth through{" "}
-                <strong className="text-white">
-                  40 Bible studies over 4 months.
-                </strong>
-              </p>
-              <p className="mt-4 leading-7 text-white/70">
-                It is inspired by Christ&apos;s 40 days of fasting before He
-                began His public ministry. He prepared before He served, and so
-                should we. Each study counts as one day of that journey, so 40
-                studies make up the 40 days.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-2xl font-black text-white">
-                What you will learn
-              </h3>
-              <ul className="mt-4 list-disc space-y-3 pl-5 leading-7 text-white/70">
-                <li>
-                  Each study covers one truth, and each truth is a foundation
-                  for anyone who wants to commit their life to present truth.
-                </li>
-                <li>
-                  We cover everything from theory to practical application, so
-                  that a man of God can rightly divide the word of truth.
-                </li>
-                <li>
-                  As you water others, you are watered yourself. You become a
-                  worker who needs not be ashamed, thoroughly equipped for every
-                  good work.
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="text-2xl font-black text-white">
-                Who will teach you
-              </h3>
-              <p className="mt-4 leading-7 text-white/70">
-                Students will learn from{" "}
-                <strong className="text-white">ministers around the world</strong>{" "}
-                who are experienced in gospel ministry.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-2xl font-black text-white">
-                Be part of the journey
-              </h3>
-              <p className="mt-4 leading-7 text-white/70">
-                You are welcome to join us:
-              </p>
-              <ul className="mt-3 list-disc space-y-2 pl-5 leading-7 text-white/70">
-                <li>
-                  <strong className="text-white">As a student</strong>, to
-                  learn and be grounded
-                </li>
-                <li>
-                  <strong className="text-white">As a teacher</strong>, to
-                  share what God has given you
-                </li>
-                <li>
-                  <strong className="text-white">As a partner or sponsor</strong>,
-                  to keep this work going
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="mt-12 border-t border-white/10 pt-6">
-            <p className="text-xl font-black text-[#a5ff00]">SERVE* If Saved</p>
-            <p className="mt-2 text-white">Byron Onyango</p>
-            <p className="text-sm text-white/60">Gospel Minister</p>
-          </div>
+          <Link href="/serve/about" className="mt-7 inline-flex rounded-full bg-[#a5ff00] px-6 py-3 font-extrabold text-[#06182b] transition hover:bg-[#baff36]">
+            About SERVE and our team <span aria-hidden className="ml-2">→</span>
+          </Link>
         </div>
       </section>
 
