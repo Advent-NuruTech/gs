@@ -43,7 +43,7 @@ function TeamMemberCard({ member }: { member: ServeTeamMember }) {
           className="block w-full overflow-hidden bg-[#06182b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a5ff00]"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={member.profile_image_url} alt={`${member.name}, ${member.role || "SERVE team member"}`} className="aspect-[4/3] w-full object-cover transition duration-300 hover:scale-[1.02]" />
+          <img src={member.profile_image_url} alt={`${member.name}, ${member.role || "SERVE team member"}`} className="aspect-[4/3] w-full object-contain" />
         </button>
         <div className="min-w-0 p-5 sm:p-6">
           <p className="text-xs font-bold uppercase tracking-[.18em] text-[#a5ff00]">SERVE team</p>
@@ -93,7 +93,7 @@ function TeamMemberCard({ member }: { member: ServeTeamMember }) {
                   className="w-36 shrink-0 snap-start overflow-hidden rounded-xl border border-white/15 bg-[#06182b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a5ff00]"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={photo.image_url} alt={photo.caption} className="aspect-[4/3] w-full object-cover" />
+                  <img src={photo.image_url} alt={photo.caption} className="aspect-[4/3] w-full object-contain" />
                   {photo.caption && index > 0 ? <span className="block truncate px-2 py-2 text-left text-xs text-white/70">{photo.caption}</span> : null}
                 </button>
               ))}
@@ -164,7 +164,7 @@ function TeamMemberCard({ member }: { member: ServeTeamMember }) {
                   className={`w-28 shrink-0 snap-start overflow-hidden rounded-lg border-2 ${index === activeIndex ? "border-[#a5ff00]" : "border-white/15"}`}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={photo.image_url} alt="" className="aspect-[4/3] w-full object-cover" />
+                  <img src={photo.image_url} alt="" className="aspect-[4/3] w-full object-contain" />
                 </button>
               ))}
             </div>

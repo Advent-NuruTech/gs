@@ -6,7 +6,7 @@ const SERVE_CONTACT_EMAIL = "ifsavedserve@gmail.com";
 const usefulLinks = [
   { href: "/serve", label: "SERVE* If Saved home" },
   { href: "/serve/about", label: "About SERVE and our team" },
-  { href: "/serve/about#team", label: "Meet the team" },
+
   { href: "/serve/timetable", label: "Study timetable" },
   { href: "/serve/seven-pillars", label: "Seven Pillars" },
   { href: "/serve/baptismal-vows", label: "Baptismal vows" },
