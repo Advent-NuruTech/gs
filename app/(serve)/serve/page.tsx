@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import ServeImageCarousel from "@/components/serve/ServeImageCarousel";
 import ServeLearningPath from "@/components/serve/ServeLearningPath";
-import ServeInstallButton from "@/components/serve/ServeInstallButton";
 import ServeQuickNavigation from "@/components/serve/ServeQuickNavigation";
 import type { Metadata } from "next";
 
@@ -102,7 +101,7 @@ export default function ServeIfSavedPage() {
           <div className="flex items-center gap-1">
             <Link
               href="/serve/register"
-              className="rounded-full bg-[#a5ff00] px-5 py-2.5 text-sm font-bold text-[#06182b] transition hover:scale-[1.02]"
+              className="rounded-full bg-[#a5ff00] px-3 py-2 text-xs font-black text-[#06182b] transition hover:scale-[1.02] sm:px-5 sm:py-2.5 sm:text-sm"
             >
               Book an interview
             </Link>
@@ -144,33 +143,24 @@ export default function ServeIfSavedPage() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
               href="/serve/timetable"
-                className="rounded-full bg-[#a5ff00] px-7 py-4 font-extrabold text-[#06182b] hover:bg-[#baff36]"
+                className="inline-flex w-[calc(50%-0.5rem)] items-center justify-center rounded-full bg-[#a5ff00] px-3 py-3.5 text-center text-sm font-extrabold text-[#06182b] hover:bg-[#baff36] sm:w-auto sm:px-7 sm:py-4 sm:text-base"
               >
                 View programme <span aria-hidden>→</span>
               </Link>
 
               <Link
-                href="/serve/library"
-                className="rounded-full border border-white/30 px-7 py-4 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]"
-              >
-                Studio resources
-              </Link>
-
-              <Link
                 href="/serve/interviews"
-                className="rounded-full border border-white/30 px-7 py-4 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]"
+                className="inline-flex w-[calc(50%-0.5rem)] items-center justify-center rounded-full border border-white/30 px-3 py-3.5 text-center text-sm font-bold hover:border-[#a5ff00] hover:text-[#a5ff00] sm:w-auto sm:px-7 sm:py-4 sm:text-base"
               >
                 Watch stories
               </Link>
 
               <Link
                 href="/serve/donate"
-                className="rounded-full border border-[#a5ff00]/60 px-7 py-4 font-bold text-[#a5ff00] hover:bg-[#a5ff00] hover:text-[#06182b]"
+                className="inline-flex w-full items-center justify-center rounded-full border border-[#a5ff00]/60 px-5 py-3.5 text-sm font-bold text-[#a5ff00] hover:bg-[#a5ff00] hover:text-[#06182b] sm:w-auto sm:px-7 sm:py-4 sm:text-base"
               >
                 Support SERVE
               </Link>
-
-              <ServeInstallButton />
             </div>
 
             <div className="mt-12 flex flex-wrap gap-8 text-sm text-white/70">
