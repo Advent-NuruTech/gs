@@ -113,7 +113,7 @@ export default async function ServeAboutPage() {
                 <li><strong>As a partner or sponsor</strong>, to keep this work going.</li>
               </ul>
               <Link href="/serve/register" className="mt-5 inline-flex rounded-full bg-[#06182b] px-5 py-3 font-bold text-[#a5ff00] hover:bg-[#0b2947]">
-                Apply to join
+                Book an interview
               </Link>
             </article>
           </div>

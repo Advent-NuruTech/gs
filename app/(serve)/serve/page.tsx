@@ -77,6 +77,9 @@ export default function ServeIfSavedPage() {
             <Link href="/serve/about" className="hover:text-[#a5ff00]">
               About
             </Link>
+            <Link href="/serve/interviews" className="hover:text-[#a5ff00]">
+              Stories
+            </Link>
 
             <a href="#journey" className="hover:text-[#a5ff00]">
               40-Day Series
@@ -101,7 +104,7 @@ export default function ServeIfSavedPage() {
               href="/serve/register"
               className="rounded-full bg-[#a5ff00] px-5 py-2.5 text-sm font-bold text-[#06182b] transition hover:scale-[1.02]"
             >
-              Register
+              Book an interview
             </Link>
             <ServeQuickNavigation />
           </div>
@@ -118,7 +121,7 @@ export default function ServeIfSavedPage() {
           <div className="max-w-3xl">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#a5ff00]/40 bg-[#a5ff00]/10 px-4 py-2 text-xs font-bold uppercase tracking-[.2em] text-[#a5ff00]">
               <span className="h-2 w-2 rounded-full bg-[#a5ff00]" />
-              A 4-month Bible journey
+              Stories of faith in action
             </div>
 
             {/* BRAND LOGO TEXT */}
@@ -127,14 +130,15 @@ export default function ServeIfSavedPage() {
             </div>
 
             <p className="mt-6 max-w-2xl text-xl font-medium leading-relaxed text-white/85 sm:text-2xl">
-              Forty Bible studies. One journey from the foundations to a firm
-              understanding of Present Truth.
+              Practical Christianity. Real testimonies. The knowledge of the
+              only true God restored one story at a time.
             </p>
 
             <p className="mt-4 max-w-xl leading-7 text-white/65">
-              A guided, Scripture-first learning journey designed to help you
-              understand what you believe, why you believe it, and how to live
-              and share it.
+              We share the stories of people living practical Christianity,
+              through faith in the only true God and His Son, Jesus Christ.
+              Through conversations, we document their journeys, testimonies
+              and Christian entrepreneurship.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
@@ -150,6 +154,13 @@ export default function ServeIfSavedPage() {
                 className="rounded-full border border-white/30 px-7 py-4 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]"
               >
                 Explore the studies
+              </Link>
+
+              <Link
+                href="/serve/interviews"
+                className="rounded-full border border-white/30 px-7 py-4 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]"
+              >
+                Watch stories
               </Link>
 
               <Link
@@ -194,6 +205,59 @@ export default function ServeIfSavedPage() {
           <Link href="/serve/about" className="mt-7 inline-flex rounded-full bg-[#a5ff00] px-6 py-3 font-extrabold text-[#06182b] transition hover:bg-[#baff36]">
             About SERVE and our team <span aria-hidden className="ml-2">→</span>
           </Link>
+        </div>
+      </section>
+
+      <section className="bg-[#0788dc] px-5 py-20 text-[#06182b]">
+        <div className="mx-auto max-w-6xl">
+          <div className="max-w-4xl">
+            <p className="text-sm font-black uppercase tracking-[.2em] text-white">Catalyst to the mission</p>
+            <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">
+              Restoring the knowledge of the only true God
+            </h2>
+            <p className="mt-6 text-lg leading-8 text-white/95">
+              Our vision is to go through the whole world, showing conversion not only in word, but in action.
+            </p>
+            <blockquote className="mt-6 border-l-4 border-[#06182b] pl-5 text-lg font-bold">
+              “Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.”
+              <cite className="mt-2 block text-sm font-semibold text-[#06182b]/70">Matthew 5:16</cite>
+            </blockquote>
+          </div>
+
+          <div className="mt-10 grid gap-5 md:grid-cols-[1fr_1fr_1fr]">
+            <article className="rounded-3xl bg-white p-6 sm:p-8">
+              <p className="text-sm font-black uppercase tracking-[.18em] text-[#0788dc]">Upcoming interviews</p>
+              <h3 className="mt-3 text-2xl font-black">Conversations worth sharing</h3>
+              <p className="mt-4 leading-7 text-[#06182b]/75">
+                We are preparing honest conversations with people living practical Christianity and walking with the only true God.
+              </p>
+              <Link href="/serve/interviews" className="mt-6 inline-flex font-black text-[#0788dc]">
+                View interviews <span aria-hidden className="ml-2">→</span>
+              </Link>
+            </article>
+
+            <article className="rounded-3xl bg-[#06182b] p-6 text-white sm:p-8">
+              <p className="text-sm font-black uppercase tracking-[.18em] text-[#a5ff00]">Invite us</p>
+              <h3 className="mt-3 text-2xl font-black">Share your story</h3>
+              <p className="mt-4 leading-7 text-white/75">
+                Would you like us to have a conversation with you? Let us capture your story and tell the world what you have been doing.
+              </p>
+              <Link href="/serve/register" className="mt-6 inline-flex rounded-full bg-[#a5ff00] px-5 py-3 font-black text-[#06182b]">
+                Book an interview
+              </Link>
+            </article>
+
+            <article className="rounded-3xl bg-white p-6 sm:p-8">
+              <p className="text-sm font-black uppercase tracking-[.18em] text-[#0788dc]">Help it reach</p>
+              <h3 className="mt-3 text-2xl font-black">Support the work</h3>
+              <p className="mt-4 leading-7 text-[#06182b]/75">
+                Help improve our studio instruments and video quality so these stories can reach someone who truly needs them.
+              </p>
+              <Link href="/serve/donate" className="mt-6 inline-flex font-black text-[#0788dc]">
+                Donate to SERVE <span aria-hidden className="ml-2">→</span>
+              </Link>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -242,25 +306,25 @@ export default function ServeIfSavedPage() {
         <div className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(6,24,43,.92),rgba(6,24,43,.96)),url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1800&q=80)] bg-cover bg-center" />
 
         <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">
-          Your journey begins here
+          Your story matters
         </p>
 
         <h2 className="mx-auto mt-4 max-w-3xl text-4xl font-black sm:text-6xl">
-          Be rooted in the Word.
+          Let your light shine.
           <br />
-          Be ready to serve.
+          Share what God has done.
         </h2>
 
         <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-white/70">
-          Take the first step into a structured four-month journey of Bible
-          discovery, conviction and growth.
+          It does not have to be big. All big things start small. Invite us to
+          capture your story and help practical Christianity reach the world.
         </p>
 
         <Link
           href="/serve/register"
           className="mt-9 inline-block rounded-full bg-[#a5ff00] px-8 py-4 font-extrabold text-[#06182b]"
         >
-          Apply to join <span aria-hidden>→</span>
+          Book an interview <span aria-hidden>→</span>
         </Link>
       </section>
 

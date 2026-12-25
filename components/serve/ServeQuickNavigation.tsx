@@ -8,6 +8,7 @@ import { MoreVertical, X } from "lucide-react";
 const navigationLinks = [
   { href: "/serve", label: "Home" },
   { href: "/serve/about", label: "About SERVE" },
+  { href: "/serve/interviews", label: "Stories & interviews" },
   { href: "/serve#journey", label: "40-Day Series" },
   { href: "/serve#method", label: "How it works" },
   { href: "/serve/timetable", label: "Study timetable" },
@@ -16,7 +17,7 @@ const navigationLinks = [
   { href: "/serve/fundamental-principles", label: "Fundamental principles" },
   { href: "/serve/library", label: "Learning library" },
   { href: "/serve/donate", label: "Support SERVE" },
-  { href: "/serve/register", label: "Register" },
+  { href: "/serve/register", label: "Book an interview" },
 ];
 
 export default function ServeQuickNavigation() {

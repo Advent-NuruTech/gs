@@ -28,6 +28,7 @@ export async function middleware(request: NextRequest) {
       "/donate",
       "/donate/success",
       "/fundamental-principles",
+      "/interviews",
       "/library",
       "/privacy",
       "/register",

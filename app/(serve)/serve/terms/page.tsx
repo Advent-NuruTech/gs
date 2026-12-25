@@ -10,12 +10,12 @@ const sections = [
   {
     title: "1. About these terms",
     content:
-      "These terms apply when you visit or use the SERVE* If Saved website, apply to join its Bible-study programme, or access its timetable and learning information. By using these pages or submitting an application, you agree to these terms. If you do not agree, please do not use the website or submit an application.",
+      "These terms apply when you visit or use the SERVE* If Saved website, submit a Bible-study or interview request, or access its timetable and learning information. By using these pages or submitting a request, you agree to these terms. If you do not agree, please do not use the website or submit a request.",
   },
   {
     title: "2. The programme and applications",
     content:
-      "SERVE* If Saved provides Bible-study and Christian learning materials, including a planned series of studies and related timetable information. Submitting the registration form is an application, not confirmation of acceptance or a guarantee of a place. We may contact applicants using the details they provide to discuss next steps. Learning materials are for general educational and religious purposes and do not guarantee any particular spiritual, personal, or other outcome.",
+      "SERVE* If Saved provides Bible-study and Christian learning materials, interview conversations and related timetable information. Submitting the request form is an application or interview invitation, not confirmation of acceptance or a guarantee of participation. We may contact applicants using the details they provide to discuss next steps. Learning and interview materials are for general educational and religious purposes and do not guarantee any particular spiritual, personal, or other outcome.",
   },
   {
     title: "3. Your information and acceptable use",

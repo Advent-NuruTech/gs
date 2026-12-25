@@ -15,7 +15,7 @@ const sections = [
   {
     title: "2. Information collected",
     content:
-      "When you submit a SERVE application, we collect the details requested on the form: your name, email address, phone number, country, town or city, and, if you choose to provide them, your church or fellowship and what you would like to learn. We also receive basic technical information needed to deliver and protect the website, such as request and device information handled by our hosting and security services.",
+      "When you submit a SERVE application or interview request, we collect the details requested on the form: your name, email address, phone number, country, town or city, and, if you choose to provide them, your church or fellowship and the story or conversation you would like to share. We also receive basic technical information needed to deliver and protect the website, such as request and device information handled by our hosting and security services.",
   },
   {
     title: "3. How information is used",

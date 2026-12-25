@@ -6,14 +6,14 @@ const SERVE_CONTACT_EMAIL = "ifsavedserve@gmail.com";
 const usefulLinks = [
   { href: "/serve", label: "SERVE* If Saved home" },
   { href: "/serve/about", label: "About SERVE and our team" },
-
+  { href: "/serve/interviews", label: "Stories & interviews" },
   { href: "/serve/timetable", label: "Study timetable" },
   { href: "/serve/seven-pillars", label: "Seven Pillars" },
   { href: "/serve/baptismal-vows", label: "Baptismal vows" },
   { href: "/serve/fundamental-principles", label: "Fundamental principles" },
   { href: "/serve/library", label: "Learning library" },
   { href: "/serve/donate", label: "Support SERVE" },
-  { href: "/serve/register", label: "Register" },
+  { href: "/serve/register", label: "Book an interview" },
 ];
 
 const whatsappHref =

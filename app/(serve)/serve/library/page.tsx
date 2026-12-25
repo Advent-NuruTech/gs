@@ -53,7 +53,7 @@ export default function ServeLibraryPage() {
           <Link href="/serve" className="font-black text-[#a5ff00]">SERVE* <span className="font-bold text-white">If Saved</span></Link>
           <nav className="flex items-center gap-3 text-sm font-bold">
             <Link href="/serve/timetable" className="text-white/75 hover:text-[#a5ff00]">Timetable</Link>
-            <Link href="/serve/register" className="rounded-full bg-[#a5ff00] px-4 py-2 text-[#06182b]">Register</Link>
+            <Link href="/serve/register" className="rounded-full bg-[#a5ff00] px-4 py-2 text-[#06182b]">Book an interview</Link>
           </nav>
         </div>
       </header>

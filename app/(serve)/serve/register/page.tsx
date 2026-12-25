@@ -75,9 +75,9 @@ export default function ServeRegistrationPage() {
       <main className="flex min-h-screen items-center justify-center bg-[#06182b] px-4 py-10 text-white sm:px-6">
         <section className="w-full max-w-2xl rounded-3xl border border-white/10 bg-white/[.04] p-6 text-center sm:p-10">
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">SERVE* If Saved</p>
-          <h1 className="mt-4 text-3xl font-black sm:text-5xl">Thank you for registering!</h1>
+          <h1 className="mt-4 text-3xl font-black sm:text-5xl">Thank you for reaching out!</h1>
           <p className="mx-auto mt-5 max-w-xl leading-7 text-white/75">
-            Your registration has been received. The SERVE team will be in touch with you about the next steps.
+            Your interview request has been received. The SERVE team will be in touch to explore your story and the next steps.
           </p>
           <p className="mt-4 text-sm text-white/55">You&apos;ll return to the SERVE homepage in 15 seconds.</p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -104,14 +104,14 @@ export default function ServeRegistrationPage() {
         </div>
 
         <section className="mt-8 rounded-3xl border border-white/10 bg-white/[.04] p-5 shadow-2xl sm:p-9">
-          <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Join the journey</p>
-          <h1 className="mt-3 text-3xl font-black sm:text-4xl">Register for SERVE</h1>
+          <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Tell the world what God has done</p>
+          <h1 className="mt-3 text-3xl font-black sm:text-4xl">Book an interview</h1>
           <p className="mt-3 leading-7 text-white/70">
-            Share a few details to apply for the 40-study Bible journey. The team will contact you with next steps.
+            Invite us to capture your Christian life, testimony or practical faith journey. It does not have to be big; all big things start small.
           </p>
 
           <div className="mt-6 space-y-3">
-            {action.errorMessage ? <StatusCard kind="error" title="Application not submitted" description={action.errorMessage} /> : null}
+            {action.errorMessage ? <StatusCard kind="error" title="Interview request not submitted" description={action.errorMessage} /> : null}
           </div>
 
           <form onSubmit={handleSubmit} className="mt-7 space-y-5 [&_label]:text-white/90">
@@ -188,11 +188,13 @@ export default function ServeRegistrationPage() {
               style={{ backgroundColor: "#06182b", color: "#fff", WebkitTextFillColor: "#fff" }}
             />
             <div className="flex flex-col gap-1.5 text-sm font-medium text-white/90">
-              <label htmlFor="serve-motivation">What would you like to learn? (optional)</label>
+              <label htmlFor="serve-motivation">Tell us about your story or conversation request</label>
               <textarea
                 id="serve-motivation"
                 rows={4}
                 maxLength={1200}
+                required
+                placeholder="Share what you are doing, what God has taught you, or why you would like to be interviewed."
                 value={form.motivation}
                 onChange={(event) => update("motivation", event.target.value)}
                 className="w-full rounded-md border border-white/20 bg-[#06182b] px-3 py-2 text-white outline-none transition placeholder:text-white/40 focus:border-[#a5ff00] focus:ring-2 focus:ring-[#a5ff00]"
@@ -215,7 +217,7 @@ export default function ServeRegistrationPage() {
                 loadingText="Submitting..."
                 className="bg-[#a5ff00] text-[#06182b] hover:bg-[#baff36]"
               >
-                Submit application
+                Book an interview
               </Button>
               <Link href="/serve/timetable" className="text-sm font-semibold text-white/70 hover:text-[#a5ff00]">
                 View the timetable
