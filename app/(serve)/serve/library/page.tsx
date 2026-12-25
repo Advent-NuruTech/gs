@@ -52,7 +52,7 @@ export default function ServeLibraryPage() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
           <Link href="/serve" className="font-black text-[#a5ff00]">SERVE* <span className="font-bold text-white">If Saved</span></Link>
           <nav className="flex items-center gap-3 text-sm font-bold">
-            <Link href="/serve/timetable" className="text-white/75 hover:text-[#a5ff00]">Timetable</Link>
+            <Link href="/serve/timetable" className="text-white/75 hover:text-[#a5ff00]">Programme lineup</Link>
             <Link href="/serve/register" className="rounded-full bg-[#a5ff00] px-4 py-2 text-[#06182b]">Book an interview</Link>
           </nav>
         </div>
@@ -62,7 +62,7 @@ export default function ServeLibraryPage() {
         <div>
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">SERVE* If Saved</p>
           <h1 className="mt-3 text-4xl font-black sm:text-5xl">Library</h1>
-          <p className="mt-4 max-w-2xl leading-7 text-white/70">Courses and digital resources selected for the SERVE learning community.</p>
+          <p className="mt-4 max-w-2xl leading-7 text-white/70">Courses and digital resources selected for the SERVE community.</p>
           <div className="mt-5"><ServeInstallButton /></div>
         </div>
 

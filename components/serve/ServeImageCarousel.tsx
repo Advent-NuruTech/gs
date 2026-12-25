@@ -13,8 +13,8 @@ interface ServeGalleryImage {
 
 const defaultImage: ServeGalleryImage = {
   id: "serve-default-invitation",
-  image_url: "/images/serve/40daysbanner.jpeg",
-  caption: "“Search the scriptures.” — John 5:39",
+  image_url: "/images/serve/mansiting with bible.jpg",
+  caption: "Practical Christianity. Real testimonies. Lives transformed by faith.",
   sort_order: 0,
 };
 

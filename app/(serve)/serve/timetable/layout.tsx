@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bible Study Timetable",
-  description: "Explore the SERVE* If Saved learning path: 40 Bible studies from Scripture foundations to Christian service.",
+  title: "Programme Lineup",
+  description: "Explore the SERVE* If Saved programme lineup of presentations, interviews and practical Christian conversions.",
   alternates: { canonical: "https://serve.adventskool.co.ke/timetable" },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     siteName: "SERVE* If Saved",
-    title: "Bible Study Timetable | SERVE* If Saved",
-    description: "Explore the SERVE* If Saved learning path of 40 Bible studies.",
+    title: "Programme Lineup | SERVE* If Saved",
+    description: "Upcoming presentations and interview conversations from SERVE* If Saved.",
     url: "https://serve.adventskool.co.ke/timetable",
   },
 };

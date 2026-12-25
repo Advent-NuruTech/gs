@@ -25,7 +25,7 @@ export default function ServeDonatePage() {
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Voluntary support</p>
           <h1 className="mt-3 text-3xl font-black sm:text-4xl">Support the SERVE ministry</h1>
           <p className="mt-3 leading-7 text-white/75">
-            Your voluntary gift helps us provide better instruments for the studio and improve the equipment used to produce our study videos and interviews.
+            Your voluntary gift helps us provide better instruments for the studio and improve the equipment used to produce our presentations and interviews.
           </p>
           <p className="mt-3 text-sm leading-6 text-white/60">
             Payments are securely handled by Paystack. An email address is needed for checkout and your payment receipt.

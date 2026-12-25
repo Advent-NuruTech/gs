@@ -7,11 +7,11 @@ const usefulLinks = [
   { href: "/serve", label: "SERVE* If Saved home" },
   { href: "/serve/about", label: "About SERVE and our team" },
   { href: "/serve/interviews", label: "Stories & interviews" },
-  { href: "/serve/timetable", label: "Study timetable" },
+  { href: "/serve/timetable", label: "Programme lineup" },
   { href: "/serve/seven-pillars", label: "Seven Pillars" },
   { href: "/serve/baptismal-vows", label: "Baptismal vows" },
   { href: "/serve/fundamental-principles", label: "Fundamental principles" },
-  { href: "/serve/library", label: "Learning library" },
+  { href: "/serve/library", label: "Resources" },
   { href: "/serve/donate", label: "Support SERVE" },
   { href: "/serve/register", label: "Book an interview" },
 ];
@@ -59,7 +59,7 @@ export default function ServeFooter() {
           <div className="min-w-0">
             <p className="text-xl font-black text-[#a5ff00]">SERVE* If Saved</p>
             <p className="mt-3 max-w-sm text-sm leading-6 text-white/65">
-              Study the Word. Live the Word. Serve the Word.
+              Practical faith. Honest testimony. Lives restored.
             </p>
           </div>
 

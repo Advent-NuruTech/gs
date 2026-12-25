@@ -51,44 +51,43 @@ export default function TimetablePage() {
 
       {/* HERO */}
       <section className="relative isolate overflow-hidden">
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_10%,rgba(6,24,43,.94)_55%,rgba(6,24,43,.65)),url('/images/serve/bible.jpg')] bg-cover bg-center" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_10%,rgba(6,24,43,.94)_55%,rgba(6,24,43,.65)),url('/images/serve/mansiting with bible.jpg')] bg-cover bg-center" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent to-[#06182b]" />
 
         <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#a5ff00]/40 bg-[#a5ff00]/10 px-4 py-2 text-xs font-bold uppercase tracking-[.2em] text-[#a5ff00]">
             <span className="h-2 w-2 rounded-full bg-[#a5ff00]" />
-            The learning journey
+            The studio programme
           </div>
 
           <h1 className="text-5xl font-black tracking-tight sm:text-7xl">
-            <span className="text-[#a5ff00]">{studies.length}</span> Bible Studies
+            <span className="text-[#a5ff00]">{studies.length}</span> Programme Entries
           </h1>
 
           <p className="mt-6 max-w-2xl text-xl font-bold leading-relaxed text-white sm:text-2xl">
-            A journey from the foundations of Scripture to a firm understanding
-            of Present Truth.
+            Upcoming presentations, interviews and practical Christian stories.
           </p>
 
           <p className="mt-5 max-w-xl leading-7 text-white/65">
-            Explore the learning timetable of SERVE* If Saved. Each study is
-            designed to build conviction, understanding, spiritual growth and
-            readiness for Christian service.
+            Explore the SERVE* If Saved programme lineup. Each conversation and
+            presentation is designed to show conversion in action and encourage
+            faithful Christian service.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-6">
             <div>
               <p className="text-3xl font-black text-[#a5ff00]">{studies.length}</p>
-              <p className="text-sm text-white/60">Bible studies</p>
+              <p className="text-sm text-white/60">Programme entries</p>
             </div>
 
             <div className="border-l border-white/15 pl-6">
-              <p className="text-3xl font-black text-white">4</p>
-              <p className="text-sm text-white/60">Months</p>
+              <p className="text-3xl font-black text-white">Live</p>
+              <p className="text-sm text-white/60">Conversations</p>
             </div>
 
             <div className="border-l border-white/15 pl-6">
               <p className="text-3xl font-black text-[#0788dc]">1</p>
-              <p className="text-sm text-white/60">Journey of faith</p>
+              <p className="text-sm text-white/60">Faith in action</p>
             </div>
           </div>
         </div>
@@ -99,17 +98,16 @@ export default function TimetablePage() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-10">
             <p className="text-sm font-black uppercase tracking-[.2em] text-white">
-              The complete learning path
+              The complete programme
             </p>
 
             <h2 className="mt-3 text-3xl font-black sm:text-5xl">
-              Study Timetable
+              Programme Lineup
             </h2>
 
             <p className="mt-4 max-w-2xl font-medium leading-7 text-white/90">
-              Each study builds upon the previous one, leading the student
-              through a progressive understanding of the Bible and the
-              message entrusted to God&apos;s people.
+              Discover scheduled conversations, presentations and stories of
+              people living practical Christianity for the glory of God.
             </p>
           </div>
 
@@ -121,7 +119,7 @@ export default function TimetablePage() {
                 className="group flex items-start gap-4 rounded-2xl border border-[#06182b]/10 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
               >
                 <div
-                  aria-label={`Study ${study.study_number} of ${studies.length}`}
+                  aria-label={`Programme entry ${study.study_number}`}
                   className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#06182b] text-xs font-black text-[#a5ff00] transition group-hover:bg-[#a5ff00] group-hover:text-[#06182b]"
                 >
                   {study.study_number.toString().padStart(2, "0")} / {studies.length.toString().padStart(2, "0")}
@@ -129,7 +127,7 @@ export default function TimetablePage() {
 
                 <div className="pt-1">
                   <p className="text-xs font-black uppercase tracking-widest text-[#0788dc]">
-                    Bible Study {study.study_number}
+                    Programme entry {study.study_number}
                   </p>
 
                   <h3 className="mt-2 font-bold leading-6 text-[#06182b]">
@@ -154,7 +152,7 @@ export default function TimetablePage() {
               </article>
             ))}
           </div>
-          {!error && studies.length === 0 ? <StatusCard kind="info" title="The timetable is being prepared" description="Please check back soon for upcoming studies." className="mt-4" /> : null}
+          {!error && studies.length === 0 ? <StatusCard kind="info" title="The programme lineup is being prepared" description="Please check back soon for upcoming presentations and interviews." className="mt-4" /> : null}
 
           {/* BOTTOM */}
           <div className="mt-12 rounded-3xl bg-[#06182b] p-8 text-white sm:p-10">

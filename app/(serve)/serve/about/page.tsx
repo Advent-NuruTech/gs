@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 const pageUrl = "https://serve.adventskool.co.ke/about";
 const pageDescription =
-  "Learn about SERVE* If Saved, our 40-study Bible journey, and meet the people serving the mission.";
+  "Learn about SERVE* If Saved, our studio mission, practical Christian stories and the team behind the interviews.";
 
 export const metadata: Metadata = {
   title: "About SERVE* If Saved",
@@ -55,7 +55,7 @@ export default async function ServeAboutPage() {
           </p>
           <h1 className="text-5xl font-black tracking-tight sm:text-7xl">About <span className="text-[#a5ff00]">SERVE*</span></h1>
           <p className="mt-6 max-w-3xl text-xl font-bold leading-relaxed sm:text-2xl">
-            40 Studies. 4 Months. One Foundation.
+            Practical Faith. Honest Stories. Christian Service.
           </p>
           <p className="mt-5 max-w-2xl leading-7 text-white/70">
             A Scripture-first journey to understand what we believe, why we believe it, and how to live and share it.
@@ -85,18 +85,18 @@ export default async function ServeAboutPage() {
             <article className="rounded-2xl bg-white p-6 sm:p-8">
               <h2 className="text-2xl font-black">What is SERVE* If Saved?</h2>
               <p className="mt-4 leading-7 text-[#06182b]/75">
-                SERVE* If Saved is a mission to teach present truth through <strong>40 Bible studies over 4 months.</strong>
+                SERVE* If Saved is a studio and conversation platform documenting practical Christianity.
               </p>
               <p className="mt-4 leading-7 text-[#06182b]/75">
-                It is inspired by Christ&apos;s 40 days of fasting before He began His public ministry. He prepared before He served, and so should we. Each study counts as one day of that journey, so 40 studies make up the 40 days.
+                Through presentations and interviews, we capture testimonies, journeys and Christian entrepreneurship lived in obedience to the only true God and His Son, Jesus Christ.
               </p>
             </article>
             <article className="rounded-2xl bg-white p-6 sm:p-8">
-              <h2 className="text-2xl font-black">What you will learn</h2>
+              <h2 className="text-2xl font-black">What you will hear</h2>
               <ul className="mt-4 list-disc space-y-3 pl-5 leading-7 text-[#06182b]/75">
-                <li>Each study covers one truth and builds a foundation for a life committed to present truth.</li>
-                <li>We move from biblical teaching to practical application so students can rightly divide the word of truth.</li>
-                <li>As you water others, you are watered yourself and equipped for every good work.</li>
+                <li>Honest accounts of conversion and practical Christian service.</li>
+                <li>Faith lived through family life, work and Christian entrepreneurship.</li>
+                <li>Stories that show how the knowledge of God can transform a life and inspire others.</li>
               </ul>
             </article>
             <article className="rounded-2xl bg-white p-6 sm:p-8">
@@ -122,12 +122,12 @@ export default async function ServeAboutPage() {
 
           <div className="rounded-3xl bg-[#06182b] p-7 text-white sm:p-10">
             <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Keep exploring</p>
-            <h2 className="mt-3 text-3xl font-black">Study. Live. Serve.</h2>
+            <h2 className="mt-3 text-3xl font-black">Hear. Document. Inspire.</h2>
             <p className="mt-4 max-w-2xl leading-7 text-white/70">
-              Build a firm foundation through our study timetable, the Seven Pillars, and the historic Fundamental Principles.
+              Continue through our programme lineup, the Seven Pillars, and the historic Fundamental Principles.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/serve/timetable" className="rounded-full bg-[#a5ff00] px-5 py-3 font-bold text-[#06182b] hover:bg-[#baff36]">Study timetable</Link>
+              <Link href="/serve/timetable" className="rounded-full bg-[#a5ff00] px-5 py-3 font-bold text-[#06182b] hover:bg-[#baff36]">Programme lineup</Link>
               <Link href="/serve/seven-pillars" className="rounded-full border border-white/30 px-5 py-3 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]">Seven Pillars</Link>
               <Link href="/serve/fundamental-principles" className="rounded-full border border-white/30 px-5 py-3 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]">Fundamental principles</Link>
             </div>

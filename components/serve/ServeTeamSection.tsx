@@ -231,7 +231,7 @@ export default function ServeTeamSection({
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">The people behind the mission</p>
           <h2 id="serve-team-title" className="mt-2 text-3xl font-black sm:text-5xl">Our team</h2>
         </div>
-        <p className="max-w-md text-sm leading-6 text-white/60">Meet the people serving through the SERVE* If Saved Bible-study journey.</p>
+        <p className="max-w-md text-sm leading-6 text-white/60">Meet the people presenting, recording and sharing practical Christian stories through SERVE* If Saved.</p>
       </div>
 
       {refreshing ? <StatusCard kind="loading" title="Updating the SERVE team" className="mb-4" /> : null}

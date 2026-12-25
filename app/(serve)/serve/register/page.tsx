@@ -85,7 +85,7 @@ export default function ServeRegistrationPage() {
               Back to homepage
             </Link>
             <Link href="/serve/timetable" className="rounded-full border border-white/30 px-6 py-3 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]">
-              Explore timetable
+              Explore programme
             </Link>
           </div>
         </section>
@@ -220,7 +220,7 @@ export default function ServeRegistrationPage() {
                 Book an interview
               </Button>
               <Link href="/serve/timetable" className="text-sm font-semibold text-white/70 hover:text-[#a5ff00]">
-                View the timetable
+                View the programme lineup
               </Link>
             </div>
           </form>

@@ -18,23 +18,21 @@ export default function ServeLearningPath() {
           <div className="relative aspect-square overflow-hidden rounded-3xl border border-white/15">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/serve/40daysbanner.jpeg"
-              alt="SERVE 40 Bible studies program banner"
+              src="/images/serve/mansiting with bible.jpg"
+              alt="A person holding the Bible for practical Christian conversation"
               className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
 
           <div className="max-w-3xl">
             <p className="mb-3 text-sm font-extrabold uppercase tracking-[.2em] text-white">
-              The learning path
+              The programme lineup
             </p>
             <h2 className="text-4xl font-black leading-tight text-white sm:text-6xl">
-              {studies.length ? `${studies.length} Bible studies.` : "Bible studies."}
-              <br />
-              4 months of discovery.
+              Conversations.<br />Presentations.<br />Practical conversions.
             </h2>
             <p className="mt-5 max-w-2xl text-lg font-bold leading-8 text-white">
-              The studies below come directly from the published SERVE timetable. When the SERVE team adds or edits a study, this learning path updates to match.
+              Follow our programme lineup for upcoming interviews and Christian stories. Presentation and conversation updates appear here as they are announced.
             </p>
           </div>
         </div>
@@ -42,7 +40,7 @@ export default function ServeLearningPath() {
         {error ? (
           <StatusCard
             kind="error"
-            title="The learning path could not be refreshed"
+            title="The programme lineup could not be refreshed"
             description={error}
             actions={<Button size="sm" onClick={reload}>Retry</Button>}
             className="mt-6"
@@ -50,7 +48,7 @@ export default function ServeLearningPath() {
         ) : null}
 
         {loading ? (
-          <StatusCard kind="loading" title="Loading the published studies" className="mt-6" />
+          <StatusCard kind="loading" title="Loading the programme lineup" className="mt-6" />
         ) : null}
 
         <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -60,7 +58,7 @@ export default function ServeLearningPath() {
               className="min-w-0 rounded-3xl border border-[#06182b]/15 bg-white/90 p-7"
             >
               <span className="text-sm font-black tracking-[.18em]">
-                {study.study_number.toString().padStart(2, "0")} / {studies.length.toString().padStart(2, "0")}
+                  Programme {study.study_number.toString().padStart(2, "0")}
               </span>
               <h3 className="mt-4 break-words text-xl font-black">{study.title}</h3>
               {study.description ? (
@@ -76,25 +74,25 @@ export default function ServeLearningPath() {
         </div>
 
         {!loading && !error && studies.length === 0 ? (
-          <StatusCard kind="info" title="No published studies yet" description="Published studies added to the timetable will appear here." className="mt-6" />
+          <StatusCard kind="info" title="No programme entries yet" description="Upcoming presentations and interviews will appear here." className="mt-6" />
         ) : null}
 
         <div className="mt-8 rounded-3xl bg-[#06182b] p-8 text-white md:flex md:items-center md:justify-between">
           <div>
             <p className="text-sm font-bold uppercase tracking-widest text-[#a5ff00]">
-              The complete curriculum
+              The complete programme
             </p>
             <h3 className="mt-2 text-2xl font-black">
               {studies.length
-                ? `${studies.length} published studies, arranged into a four-month plan.`
-                : "Published studies, arranged into a four-month plan."}
+                ? `${studies.length} published programme entries.`
+                : "Upcoming presentations and interview conversations."}
             </h3>
           </div>
           <Link
             href="/serve/timetable"
             className="mt-6 inline-block rounded-full bg-[#a5ff00] px-7 py-3 font-bold text-[#06182b] md:mt-0"
           >
-            View entire timetable <span aria-hidden>→</span>
+            View full programme lineup <span aria-hidden>→</span>
           </Link>
         </div>
       </div>

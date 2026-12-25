@@ -8,15 +8,15 @@ import ServeQuickNavigation from "@/components/serve/ServeQuickNavigation";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "SERVE* If Saved — Bible Study Journey",
-  description: "Forty Bible studies over four months: a Scripture-first journey to learn, live, and serve.",
+  title: "SERVE* If Saved — Christian Stories & Interviews",
+  description: "Practical Christianity, real testimonies and interviews about faith in the only true God.",
   alternates: { canonical: "https://serve.adventskool.co.ke/" },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     siteName: "SERVE* If Saved",
-    title: "SERVE* If Saved — Bible Study Journey",
-    description: "Forty Bible studies over four months: a Scripture-first journey to learn, live, and serve.",
+    title: "SERVE* If Saved — Christian Stories & Interviews",
+    description: "Practical Christianity, real testimonies and interviews about faith in the only true God.",
     url: "https://serve.adventskool.co.ke/",
   },
 };
@@ -82,14 +82,14 @@ export default function ServeIfSavedPage() {
             </Link>
 
             <a href="#journey" className="hover:text-[#a5ff00]">
-              40-Day Series
+              Programme lineup
             </a>
 
             <a href="#method" className="hover:text-[#a5ff00]">
               How it works
             </a>
             <Link href="/serve/timetable" className="hover:text-[#a5ff00]">
-              Timetable
+              Programme
             </Link>
             <Link href="/serve/library" className="hover:text-[#a5ff00]">
               Library
@@ -113,7 +113,7 @@ export default function ServeIfSavedPage() {
 
       {/* HERO */}
       <section className="relative isolate overflow-hidden">
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_12%,rgba(6,24,43,.88)_48%,rgba(6,24,43,.2)),url('/images/serve/bible.jpg')] bg-cover bg-center" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,#06182b_12%,rgba(6,24,43,.88)_48%,rgba(6,24,43,.2)),url('/images/serve/mansiting with bible.jpg')] bg-cover bg-center" />
 
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-transparent to-[#06182b]" />
 
@@ -146,14 +146,14 @@ export default function ServeIfSavedPage() {
               href="/serve/timetable"
                 className="rounded-full bg-[#a5ff00] px-7 py-4 font-extrabold text-[#06182b] hover:bg-[#baff36]"
               >
-                View timetable <span aria-hidden>→</span>
+                View programme <span aria-hidden>→</span>
               </Link>
 
               <Link
                 href="/serve/library"
                 className="rounded-full border border-white/30 px-7 py-4 font-bold hover:border-[#a5ff00] hover:text-[#a5ff00]"
               >
-                Explore the studies
+                Studio resources
               </Link>
 
               <Link
@@ -175,18 +175,18 @@ export default function ServeIfSavedPage() {
 
             <div className="mt-12 flex flex-wrap gap-8 text-sm text-white/70">
               <div>
-                <strong className="block text-2xl text-white">40</strong>
-                Bible studies
+                <strong className="block text-2xl text-white">Real</strong>
+                Christian stories
               </div>
 
               <div>
-                <strong className="block text-2xl text-white">4 months</strong>
-                Guided learning
+                <strong className="block text-2xl text-white">Faith</strong>
+                In practical action
               </div>
 
               <div>
-                <strong className="block text-2xl text-white">Bible-first</strong>
-                Every lesson
+                <strong className="block text-2xl text-white">The Word</strong>
+                At the centre
               </div>
             </div>
           </div>
@@ -198,7 +198,7 @@ export default function ServeIfSavedPage() {
       <section id="about" className="mx-auto max-w-7xl px-5 py-20">
         <div className="mx-auto max-w-4xl rounded-3xl border border-white/10 bg-white/[.04] p-7 sm:p-10">
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Our story</p>
-          <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">40 Studies. 4 Months. One Foundation.</h2>
+          <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">Practical faith. Honest conversations. One God.</h2>
           <p className="mt-5 max-w-2xl leading-7 text-white/70">
             Discover the mission behind SERVE* If Saved, meet the team, and learn how this Scripture-first journey prepares people to serve.
           </p>
@@ -268,20 +268,20 @@ export default function ServeIfSavedPage() {
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
             <p className="mb-3 text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">
-              A simple rhythm
+              A conversation-first approach
             </p>
 
             <h2 className="text-4xl font-black sm:text-5xl">
-              Study. Live. Serve.
+              Hear. Document. Inspire.
             </h2>
           </div>
 
           <div className="space-y-5">
             {[
-              "Learn the topic through a guided series.",
-              "Study the Bible texts personally and in context.",
-              "Ask questions, revisit key truths and build clarity.",
-              "Apply what you learn and share it with others.",
+              "Invite people living practical Christianity into conversation.",
+              "Document testimonies, journeys and Christian entrepreneurship.",
+              "Present each story honestly and faithfully.",
+              "Share it so others can see conversion in action.",
             ].map((step, i) => (
               <div
                 key={step}
@@ -303,7 +303,7 @@ export default function ServeIfSavedPage() {
         id="join"
         className="relative isolate overflow-hidden px-5 py-24 text-center"
       >
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(6,24,43,.92),rgba(6,24,43,.96)),url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1800&q=80)] bg-cover bg-center" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(6,24,43,.92),rgba(6,24,43,.96)),url('/images/serve/mansiting with bible.jpg')] bg-cover bg-center" />
 
         <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">
           Your story matters
