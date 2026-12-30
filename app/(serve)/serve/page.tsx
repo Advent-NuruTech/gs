@@ -1,10 +1,12 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import ServeImageCarousel from "@/components/serve/ServeImageCarousel";
 import ServeLearningPath from "@/components/serve/ServeLearningPath";
 import ServeLatestVideos from "@/components/serve/ServeLatestVideos";
 import ServeQuickNavigation from "@/components/serve/ServeQuickNavigation";
+import { SERVE_USEFUL_WEBSITES } from "@/lib/serve/websites";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -287,6 +289,33 @@ export default function ServeIfSavedPage() {
 
                 <p className="self-center text-white/80">{step}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="useful-websites-title" className="bg-[#06182b] px-5 py-20 text-white">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">More resources</p>
+          <h2 id="useful-websites-title" className="mt-3 text-3xl font-black sm:text-5xl">
+            Useful websites
+          </h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+            {SERVE_USEFUL_WEBSITES.map((website) => (
+              <a
+                key={website.href}
+                href={website.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit ${website.label} (opens in a new tab)`}
+                className="group flex min-w-0 items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/[.04] p-6 transition hover:border-[#a5ff00]/60 hover:bg-white/[.08] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a5ff00]"
+              >
+                <span className="min-w-0">
+                  <span className="block break-words text-lg font-bold text-white">{website.label}</span>
+                  <span className="mt-2 block break-all text-sm text-white/60">{website.href}</span>
+                </span>
+                <ArrowUpRight className="h-5 w-5 shrink-0 text-[#a5ff00] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+              </a>
             ))}
           </div>
         </div>

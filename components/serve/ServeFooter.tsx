@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Instagram, Mail, MessageCircle, Music2, Phone, Youtube } from "lucide-react";
+import { SERVE_USEFUL_WEBSITES } from "@/lib/serve/websites";
 
 const SERVE_CONTACT_EMAIL = "ifsavedserve@gmail.com";
 
@@ -63,7 +64,7 @@ export default function ServeFooter() {
             </p>
           </div>
 
-          <nav aria-label="Useful links">
+          <nav aria-label="Useful links" className="min-w-0">
             <h2 className="text-sm font-bold uppercase tracking-wider text-white">Useful links</h2>
             <ul className="mt-4 space-y-3">
               {usefulLinks.map((link) => (
@@ -83,6 +84,24 @@ export default function ServeFooter() {
                 </a>
               </li>
             </ul>
+            <div className="mt-6">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-white/75">Useful websites</h3>
+              <ul className="mt-3 space-y-3">
+                {SERVE_USEFUL_WEBSITES.map((website) => (
+                  <li key={website.href}>
+                    <a
+                      href={website.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-start gap-1 break-words text-sm text-white/65 transition hover:text-[#a5ff00]"
+                    >
+                      <span>{website.label}</span>
+                      <ArrowUpRight className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </nav>
 
           <div>
