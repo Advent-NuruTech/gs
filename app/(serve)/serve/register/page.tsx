@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
@@ -104,6 +105,15 @@ export default function ServeRegistrationPage() {
         </div>
 
         <section className="mt-8 rounded-3xl border border-white/10 bg-white/[.04] p-5 shadow-2xl sm:p-9">
+          <div className="mb-6 flex justify-center">
+            <Image
+              src="/images/serve/servelogo.png"
+              alt="SERVE* If Saved logo"
+              width={56}
+              height={56}
+              className="rounded-full object-cover"
+            />
+          </div>
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Tell the world what God has done</p>
           <h1 className="mt-3 text-3xl font-black sm:text-4xl">Book an interview</h1>
           <p className="mt-3 leading-7 text-white/70">

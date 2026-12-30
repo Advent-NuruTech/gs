@@ -58,7 +58,7 @@ export default function ServeInterviewsPage() {
         </div>
       </section>
 
-      <section className="bg-[#0788dc] px-5 py-16 text-[#06182b]">
+      <section className="bg-[#06182b] px-5 py-16 text-white">
         <div className="mx-auto max-w-6xl">
           <div className="grid gap-6 lg:grid-cols-2">
             <article className="rounded-3xl bg-[#06182b] p-7 text-white sm:p-10">
@@ -87,7 +87,7 @@ export default function ServeInterviewsPage() {
               </div>
             </article>
 
-            <article className="rounded-3xl bg-white p-7 sm:p-10">
+            <article className="rounded-3xl bg-white p-7 text-[#06182b] sm:p-10">
               <p className="text-sm font-black uppercase tracking-[.18em] text-[#0788dc]">
                 Past stories
               </p>
@@ -103,7 +103,7 @@ export default function ServeInterviewsPage() {
             </article>
           </div>
 
-          <article className="mt-6 grid gap-8 rounded-3xl border border-[#06182b]/10 bg-white p-7 sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
+          <article className="mt-6 grid gap-8 rounded-3xl border border-[#06182b]/10 bg-white p-7 text-[#06182b] sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
               <p className="text-sm font-black uppercase tracking-[.18em] text-[#0788dc]">
                 Would you like us to have a conversation with you?
@@ -130,7 +130,7 @@ export default function ServeInterviewsPage() {
               Subscribe, like, comment and share, so these stories can reach
               someone who truly needs them.
             </p>
-            <p className="mx-auto mt-4 max-w-3xl leading-7 text-[#06182b]/75">
+            <p className="mx-auto mt-4 max-w-3xl leading-7 text-white/75">
               If you have tasted the word of life, you cannot keep it to
               yourself. You must share it, in every way you can.
             </p>

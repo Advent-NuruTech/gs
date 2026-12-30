@@ -51,7 +51,7 @@ export default function ServeDonationForm() {
           <StatusCard kind="error" title="Donation checkout could not start" description={action.errorMessage} />
         </div>
       ) : null}
-      <form onSubmit={submit} className="mt-7 space-y-5 [&_label]:text-white/90">
+      <form id="serve-donation-form" onSubmit={submit} className="mt-7 space-y-5 [&_label]:text-white/90">
         <Input
           id="serve-donation-amount"
           label="Donation amount (KES)"
@@ -91,11 +91,22 @@ export default function ServeDonationForm() {
           type="submit"
           loading={action.isLoading}
           loadingText="Connecting to Paystack..."
-          className="w-full bg-[#a5ff00] py-3 text-[#06182b] hover:bg-[#baff36]"
+          className="hidden w-full bg-[#a5ff00] py-3 text-[#06182b] hover:bg-[#baff36] sm:inline-flex"
         >
           Continue to secure payment
         </Button>
       </form>
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#06182b]/95 px-4 pt-3 pb-[max(env(safe-area-inset-bottom),0.75rem)] shadow-[0_-8px_24px_rgba(0,0,0,.2)] backdrop-blur sm:hidden">
+        <Button
+          form="serve-donation-form"
+          type="submit"
+          loading={action.isLoading}
+          loadingText="Connecting to Paystack..."
+          className="w-full bg-[#a5ff00] py-3 text-[#06182b] hover:bg-[#baff36]"
+        >
+          Continue to secure payment
+        </Button>
+      </div>
     </>
   );
 }

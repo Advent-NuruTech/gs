@@ -12,9 +12,9 @@ export default function ServeLearningPath() {
   const featuredStudies = studies.slice(0, 6);
 
   return (
-    <section id="journey" className="bg-[#0788dc] px-5 py-24 text-[#06182b]">
+    <section id="journey" className="bg-[#06182b] px-5 py-24 text-white">
       <div className="mx-auto max-w-7xl">
-        <div className="grid gap-8 rounded-[2rem] border border-white/15 bg-[#06182b]/15 p-5 sm:p-8 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
+        <div className="grid gap-8 p-5 sm:p-8 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
           <div className="relative aspect-square overflow-hidden rounded-3xl border border-white/15">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -55,7 +55,7 @@ export default function ServeLearningPath() {
           {featuredStudies.map((study) => (
             <article
               key={study.id}
-              className="min-w-0 rounded-3xl border border-[#06182b]/15 bg-white/90 p-7"
+              className="min-w-0 rounded-3xl border border-[#06182b]/15 bg-white p-7 text-[#06182b]"
             >
               <span className="text-sm font-black tracking-[.18em]">
                   Programme {study.study_number.toString().padStart(2, "0")}

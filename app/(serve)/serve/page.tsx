@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import ServeImageCarousel from "@/components/serve/ServeImageCarousel";
 import ServeLearningPath from "@/components/serve/ServeLearningPath";
+import ServeLatestVideos from "@/components/serve/ServeLatestVideos";
 import ServeQuickNavigation from "@/components/serve/ServeQuickNavigation";
 import type { Metadata } from "next";
 
@@ -31,7 +32,7 @@ function ServeLogoText({
         className={`font-black tracking-tight text-[#a5ff00] ${
           size === "large"
             ? "text-7xl sm:text-9xl"
-            : "text-3xl"
+            : "text-2xl sm:text-3xl"
         }`}
         style={{
           textShadow:
@@ -59,14 +60,14 @@ export default function ServeIfSavedPage() {
     <main className="min-h-screen bg-[#06182b] text-white">
       {/* HEADER */}
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#06182b]/90 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
-          <a href="#" className="flex items-center gap-3">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-4 sm:px-5">
+          <a href="#" className="flex shrink-0 items-center gap-2 sm:gap-3">
             <Image
               src="/images/serve/servelogo.png"
               alt="SERVE if saved logo"
               width={52}
               height={52}
-              className="rounded-full object-cover"
+              className="shrink-0 rounded-full object-cover"
             />
 
             <ServeLogoText />
@@ -98,12 +99,13 @@ export default function ServeIfSavedPage() {
             </Link>
           </nav>
 
-          <div className="flex items-center gap-1">
+          <div className="flex shrink-0 items-center gap-1">
             <Link
               href="/serve/register"
-              className="rounded-full bg-[#a5ff00] px-3 py-2 text-xs font-black text-[#06182b] transition hover:scale-[1.02] sm:px-5 sm:py-2.5 sm:text-sm"
+              className="whitespace-nowrap rounded-full bg-[#a5ff00] px-2.5 py-2 text-[11px] font-black text-[#06182b] transition hover:scale-[1.02] sm:px-5 sm:py-2.5 sm:text-sm"
             >
-              Book an interview
+              <span className="sm:hidden">Book interview</span>
+              <span className="hidden sm:inline">Book an interview</span>
             </Link>
             <ServeQuickNavigation />
           </div>
@@ -185,6 +187,8 @@ export default function ServeIfSavedPage() {
         </div>
       </section>
 
+      <ServeLatestVideos />
+
       <section id="about" className="mx-auto max-w-7xl px-5 py-20">
         <div className="mx-auto max-w-4xl rounded-3xl border border-white/10 bg-white/[.04] p-7 sm:p-10">
           <p className="text-sm font-bold uppercase tracking-[.2em] text-[#a5ff00]">Our story</p>
@@ -198,7 +202,7 @@ export default function ServeIfSavedPage() {
         </div>
       </section>
 
-      <section className="bg-[#0788dc] px-5 py-20 text-[#06182b]">
+      <section className="bg-[#06182b] px-5 py-20 text-white">
         <div className="mx-auto max-w-6xl">
           <div className="max-w-4xl">
             <p className="text-sm font-black uppercase tracking-[.2em] text-white">Catalyst to the mission</p>
@@ -208,14 +212,14 @@ export default function ServeIfSavedPage() {
             <p className="mt-6 text-lg leading-8 text-white/95">
               Our vision is to go through the whole world, showing conversion not only in word, but in action.
             </p>
-            <blockquote className="mt-6 border-l-4 border-[#06182b] pl-5 text-lg font-bold">
+            <blockquote className="mt-6 border-l-4 border-[#a5ff00] pl-5 text-lg font-bold">
               “Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.”
-              <cite className="mt-2 block text-sm font-semibold text-[#06182b]/70">Matthew 5:16</cite>
+              <cite className="mt-2 block text-sm font-semibold text-white/70">Matthew 5:16</cite>
             </blockquote>
           </div>
 
           <div className="mt-10 grid gap-5 md:grid-cols-[1fr_1fr_1fr]">
-            <article className="rounded-3xl bg-white p-6 sm:p-8">
+            <article className="rounded-3xl bg-white p-6 text-[#06182b] sm:p-8">
               <p className="text-sm font-black uppercase tracking-[.18em] text-[#0788dc]">Upcoming interviews</p>
               <h3 className="mt-3 text-2xl font-black">Conversations worth sharing</h3>
               <p className="mt-4 leading-7 text-[#06182b]/75">
@@ -237,7 +241,7 @@ export default function ServeIfSavedPage() {
               </Link>
             </article>
 
-            <article className="rounded-3xl bg-white p-6 sm:p-8">
+            <article className="rounded-3xl bg-white p-6 text-[#06182b] sm:p-8">
               <p className="text-sm font-black uppercase tracking-[.18em] text-[#0788dc]">Help it reach</p>
               <h3 className="mt-3 text-2xl font-black">Support the work</h3>
               <p className="mt-4 leading-7 text-[#06182b]/75">

@@ -124,7 +124,7 @@ export default async function ServeAboutPage() {
         </div>
       </section>
 
-      <section className="bg-[#f4f8fc] px-5 py-16 text-[#06182b] sm:py-24">
+      <section className="bg-[#06182b] px-5 py-16 text-white sm:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="grid items-end gap-8 lg:grid-cols-[1fr_.72fr]">
             <div>
@@ -133,7 +133,7 @@ export default async function ServeAboutPage() {
                 Truth must be received before truth can be served.
               </h2>
             </div>
-            <p className="max-w-xl text-lg leading-8 text-[#06182b]/65">
+            <p className="max-w-xl text-lg leading-8 text-white/65">
               Every Christian is called to share the light received—but faithful service begins with a firm foundation in Scripture and present truth.
             </p>
           </div>
@@ -161,7 +161,7 @@ export default async function ServeAboutPage() {
             ].map(({ icon: Icon, number, title, copy }) => (
               <article
                 key={title}
-                className="group rounded-[2rem] border border-[#06182b]/10 bg-white p-7 shadow-[0_18px_60px_rgba(6,24,43,.07)] transition duration-300 hover:-translate-y-1 hover:border-[#0788dc]/30 sm:p-8"
+                className="group rounded-[2rem] border border-[#06182b]/10 bg-white p-7 text-[#06182b] shadow-[0_18px_60px_rgba(6,24,43,.07)] transition duration-300 hover:-translate-y-1 hover:border-[#0788dc]/30 sm:p-8"
               >
                 <div className="flex items-center justify-between">
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0788dc] text-white">
@@ -177,8 +177,7 @@ export default async function ServeAboutPage() {
         </div>
       </section>
 
-      <section className="relative isolate overflow-hidden px-5 py-16 sm:py-24">
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(135deg,#0788dc_0%,#0788dc_58%,#056cba_100%)]" />
+      <section className="relative isolate overflow-hidden bg-[#06182b] px-5 py-16 text-white sm:py-24">
         <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full border-[60px] border-[#a5ff00]/10" />
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
@@ -190,10 +189,10 @@ export default async function ServeAboutPage() {
               <p className="mt-6 text-sm font-bold uppercase tracking-[.18em] text-[#a5ff00]">Matthew 5:16</p>
             </div>
 
-            <div className="text-[#06182b]">
+            <div>
               <p className="text-sm font-black uppercase tracking-[.24em] text-white/80">Our standard</p>
               <h2 className="mt-4 text-4xl font-black leading-[1.05] sm:text-6xl">One message. Many lives. Eternal purpose.</h2>
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-[#06182b]/80">
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-white/80">
                 Our studio exists to present the knowledge of the only true God and His Son, Jesus Christ through stories that are honest, clear and lived in action.
               </p>
               <div className="mt-8 grid grid-cols-2 gap-3">
@@ -203,7 +202,7 @@ export default async function ServeAboutPage() {
                   ["Africa", "A continent-wide reach"],
                   ["Action", "Faith lived visibly"],
                 ].map(([value, label]) => (
-                  <div key={value} className="rounded-2xl bg-white/90 p-5">
+                  <div key={value} className="rounded-2xl bg-white/90 p-5 text-[#06182b]">
                     <p className="text-xl font-black sm:text-2xl">{value}</p>
                     <p className="mt-1 text-xs font-bold text-[#06182b]/55 sm:text-sm">{label}</p>
                   </div>
